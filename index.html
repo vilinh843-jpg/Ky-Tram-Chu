@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hôn Ước Vong Trần (忘尘婚约) — Cẩm Nang Nhập Vai Thượng Hải</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0A0D;
+      --bg-elev: #141117;
+      --bg-card: #1A161F;
+      --bg-card-hover: #211C28;
+      --border: rgba(212, 175, 106, 0.2);
+      --border-strong: rgba(212, 175, 106, 0.45);
+      --crimson: #9B1D2C;
+      --crimson-bright: #C93546;
+      --crimson-soft: rgba(155, 29, 44, 0.22);
+      --gold: #D4AF6A;
+      --gold-light: #EED5A4;
+      --gold-soft: rgba(212, 175, 106, 0.14);
+      --text: #F4EFE6;
+      --text-muted: #BEB5AA;
+      --text-dim: #92887E;
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 22px 54px rgba(0, 0, 0, 0.55);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 15% 0%, rgba(155, 29, 44, 0.22), transparent 60%),
+        radial-gradient(ellipse 65% 40% at 90% 10%, rgba(212, 175, 106, 0.11), transparent 55%);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    button { cursor: pointer; }
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(11, 10, 13, 0.84);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--crimson), #53111B);
+      border: 1px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      color: var(--gold-light);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+      color: var(--text);
+    }
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--gold);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .nav-links a:hover {
+      background: var(--gold-soft);
+      color: var(--gold-light);
+    }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--crimson), #6E1320) !important;
+      color: var(--text) !important;
+      border: 1px solid rgba(238, 213, 164, 0.35);
+    }
+    .nav-cta:hover {
+      filter: brightness(1.12);
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    section {
+      padding: 68px 0;
+      border-bottom: 1px solid rgba(212, 175, 106, 0.11);
+    }
+    .section-head {
+      margin-bottom: 32px;
+      max-width: 740px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+    }
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      margin: 0;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    h2 {
+      font-size: clamp(30px, 4vw, 42px);
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    .lead {
+      color: var(--text-muted);
+      margin: 0;
+      font-size: 15.5px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 68px;
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--crimson-soft);
+      border: 1px solid rgba(201, 53, 70, 0.45);
+      color: #F8C4CA;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.06em;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(42px, 6vw, 66px);
+      line-height: 1.05;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+    .hero-quote {
+      border-left: 2px solid var(--crimson-bright);
+      padding: 4px 0 4px 18px;
+      margin: 22px 0 26px;
+      color: var(--text-muted);
+      font-style: italic;
+      font-size: 16px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 44px;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--crimson), #6E1320);
+      border-color: rgba(238, 213, 164, 0.38);
+      color: var(--text);
+      box-shadow: 0 12px 28px rgba(155, 29, 44, 0.35);
+    }
+    .btn-primary:hover { filter: brightness(1.1); }
+    .btn-secondary {
+      background: var(--bg-card);
+      border-color: var(--border);
+      color: var(--gold-light);
+    }
+    .btn-secondary:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-strong);
+    }
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .metric {
+      background: rgba(26, 22, 31, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 13px;
+    }
+    .metric strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 25px;
+      color: var(--gold-light);
+      line-height: 1.1;
+    }
+    .metric span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Dossier Card in Hero */
+    .dossier-card {
+      background: linear-gradient(165deg, #1B151E 0%, #110E14 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .dossier-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 85% 15%, rgba(155, 29, 44, 0.2), transparent 55%);
+      pointer-events: none;
+    }
+    .dossier-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+    }
+    .dossier-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .dossier-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.8px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .dossier-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .dossier-list .k { color: var(--text-dim); flex-shrink: 0; }
+    .dossier-list .v { color: var(--text); text-align: right; font-weight: 500; }
+    .dossier-badge {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--crimson-soft);
+      border: 1px solid rgba(201, 53, 70, 0.35);
+      font-size: 13px;
+      color: #F7D8DC;
+    }
+
+    /* Timeline & Arcs */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+    .step-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid rgba(212, 175, 106, 0.25);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .card h3 {
+      font-size: 22px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .arc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .arc-card {
+      background: linear-gradient(155deg, #1A151E, #131017);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--crimson-bright);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .arc-card h3 { font-size: 22px; color: var(--gold-light); margin-bottom: 6px; }
+    .arc-card p { margin: 0; font-size: 14.2px; color: var(--text-muted); }
+
+    /* Main Character Spotlight */
+    .spotlight {
+      background: linear-gradient(160deg, #1B1520 0%, #120F16 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+    .spotlight-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .spotlight-title h3 {
+      font-size: 32px;
+      color: var(--text);
+    }
+    .spotlight-title span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--gold);
+      margin-top: 4px;
+    }
+    .state-toggle {
+      display: inline-flex;
+      background: #0F0C12;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .state-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      min-height: 38px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .state-btn.active {
+      background: linear-gradient(135deg, var(--crimson), #6B1420);
+      color: var(--text);
+    }
+    .spotlight-body {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+    }
+    .trigger-box {
+      background: rgba(11, 10, 13, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .trigger-box h4 {
+      margin: 0 0 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+    }
+    .trigger-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--text-muted);
+      font-size: 13.8px;
+      display: grid;
+      gap: 6px;
+    }
+
+    /* Side NPCs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .chip {
+      min-height: 38px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+    .chip.active, .chip:hover {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+    .npc-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .npc-role {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--gold);
+      margin-bottom: 6px;
+      display: block;
+    }
+    .npc-meta {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(212, 175, 106, 0.18);
+      font-size: 12.8px;
+      color: var(--text-dim);
+    }
+
+    /* Commands Table */
+    .cmd-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .cmd-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .cmd-code {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-light);
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+    .cmd-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .copy-mini {
+      flex-shrink: 0;
+      min-width: 40px;
+      min-height: 36px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: rgba(212, 175, 106, 0.1);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+    .copy-mini:hover { background: rgba(212, 175, 106, 0.22); }
+
+    /* Profile XML Builder */
+    .builder-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .form-panel, .preview-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .field { margin-bottom: 15px; }
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+    .field small {
+      display: block;
+      font-size: 12px;
+      color: var(--text-dim);
+      margin-top: 4px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      background: #100E13;
+      border: 1px solid rgba(212, 175, 106, 0.24);
+      border-radius: 9px;
+      padding: 10px 12px;
+      color: var(--text);
+      font-size: 14px;
+      transition: border-color 0.2s ease;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--gold);
+      outline: none;
+    }
+    .field textarea { min-height: 76px; resize: vertical; }
+    .age-alert {
+      display: none;
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--crimson-soft);
+      border: 1px solid var(--crimson-bright);
+      color: #FBD3D8;
+      font-size: 12.8px;
+    }
+    .xml-box {
+      background: #0A090C;
+      border: 1px solid rgba(212, 175, 106, 0.26);
+      border-radius: 11px;
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 12.4px;
+      line-height: 1.62;
+      color: #EAE1D3;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 390px;
+      overflow: auto;
+      margin: 0 0 16px;
+    }
+    .preview-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Transfer Tabs */
+    .transfer-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .tab-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      min-height: 42px;
+      padding: 9px 16px;
+      border-radius: 9px;
+      background: #100E13;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--crimson), #6B1420);
+      color: var(--text);
+      border-color: rgba(238, 213, 164, 0.35);
+    }
+
+    /* Footer & Toast */
+    footer {
+      padding: 36px 0 48px;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 13.5px;
+    }
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 99;
+      background: #1B1620;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid, .spotlight-body, .builder-grid { grid-template-columns: 1fr; }
+      .timeline-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .npc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .hero-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .timeline-grid, .arc-grid, .npc-grid, .cmd-grid, .field-row { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      section { padding: 48px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="Hôn Ước Vong Trần">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L15 8.5L22 9.3L17 14L18.5 21L12 17.5L5.5 21L7 14L2 9.3L9 8.5L12 2Z"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">Hôn Ước Vong Trần</div>
+          <div class="brand-sub">忘尘婚约 · Thượng Hải</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#timeline">Bối Cảnh</a>
+        <a href="#characters">Nhân Vật</a>
+        <a href="#commands">Bảng Lệnh</a>
+        <a href="#transfer">Chuyển Sinh</a>
+        <a href="#profile-builder" class="nav-cta">Lập Hồ Sơ XML</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            THƯỢNG HẢI HIỆN ĐẠI · HÀI NGƯỢC · FEMPOV · VỢ CHỒNG HỢP ĐỒNG
+          </span>
+          <h1>Năm Năm Quên Lãng,<br /><em>Một Bản Hôn Ước Nợ Máu</em></h1>
+          <p class="hero-quote">
+            “Năm năm trước, quyết định lạnh máu của anh ta đẩy người tôi yêu xuống vực. Ba năm trước, tôi ký hôn ước bước vào sào huyệt nhà họ Kỷ để trả thù. Cho đến chiều mưa hôm nay tại bệnh viện — kẻ thù ấy tỉnh dậy, quên sạch năm năm qua và đỏ hoe mắt níu lấy tay áo tôi gọi một tiếng vợ.”
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#profile-builder">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              Lập Hồ Sơ & Bắt Đầu Ngay
+            </a>
+            <a class="btn btn-secondary" href="#characters">Xem Hồ Sơ Nhân Vật</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric"><strong>5 Năm</strong><span>Ký ức bị xóa trắng</span></div>
+            <div class="metric"><strong>3 Năm</strong><span>Hôn ước lạnh nhạt</span></div>
+            <div class="metric"><strong>4 Nhánh</strong><span>Arc rẽ theo cách bạn đối xử</span></div>
+            <div class="metric"><strong>18+</strong><span>Thân mật mặc định bật</span></div>
+          </div>
+        </div>
+
+        <aside class="dossier-card" aria-label="Tóm tắt cảnh mở màn">
+          <div class="dossier-top">
+            <span>HỒ SƠ MỞ MÀN · PHÒNG VIP TẦNG 18</span>
+            <span>BỆNH VIỆN QUỐC TẾ HOA SƠN</span>
+          </div>
+          <ul class="dossier-list">
+            <li><span class="k">Nhân vật chính</span><span class="v">Kỷ Trầm Chu (29 · Chủ tịch Kỷ Thị)</span></li>
+            <li><span class="k">Tình trạng</span><span class="v">Mất trí nhớ tạm thời 5 năm · Nhân cách hóa khờ</span></li>
+            <li><span class="k">Phản ứng tức thì</span><span class="v">Không tin lời Thư ký nói hai vợ chồng lạnh nhạt</span></li>
+            <li><span class="k">Thế cục Tập đoàn</span><span class="v">Bạn là CEO tập đoàn riêng · kiêm luôn Quyền CEO Tập đoàn Kỷ Thị của chồng (Khoản 9.4)</span></li>
+            <li><span class="k">Độ tuổi người chơi</span><span class="v">Tự do · Không cố định</span></li>
+          </ul>
+          <div class="dossier-badge">
+            <strong>Cảnh mở màn:</strong> Chiều thứ Sáu mưa phùn Thượng Hải (17:30). Thư ký Chu Tư Viễn vừa dứt lời giải thích về 3 năm hôn nhân lạnh lẽo thì bạn đẩy cửa bước vào phòng bệnh...
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Dòng Thời Gian & 4 Nhánh Rẽ</div>
+          <h2>Năm Năm Giữa Thù Hận Và Bản Hôn Ước</h2>
+          <p class="lead">Mọi hành động, ánh mắt và quyết định thương trường của bạn trong lúc Kỷ Trầm Chu đang mất trí nhớ sẽ quyết định ngày anh ta nhớ lại là địa ngục hay sự chuộc tội.</p>
+        </div>
+
+        <div class="timeline-grid" id="timelineContainer"></div>
+
+        <div class="section-head" style="margin-top: 42px; margin-bottom: 20px;">
+          <div class="eyebrow">4 Nhánh Arc Động</div>
+          <h3 style="font-size: 28px;">Tùy Cách Bạn Cư Xử, Câu Chuyện Tự Rẽ Nhánh</h3>
+        </div>
+        <div class="arc-grid" id="arcContainer"></div>
+      </div>
+    </section>
+
+    <section id="characters">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Hồ Sơ Nhân Vật</div>
+          <h2>Kỷ Trầm Chu & Vòng Xoáy 7 Nhân Vật Phụ</h2>
+          <p class="lead">Chuyển đổi trạng thái bên dưới để xem sự tương phản giữa lớp vỏ khờ khạo nũng nịu và bản năng cơ thể mất bộ lọc kiềm chế của Kỷ Trầm Chu.</p>
+        </div>
+
+        <div class="spotlight">
+          <div class="spotlight-head">
+            <div class="spotlight-title">
+              <h3>Kỷ Trầm Chu (纪沉舟)</h3>
+              <span>29 TUỔI · CHỦ TỊCH TẬP ĐOÀN KỶ THỊ · 1M88 · TUYẾT TÙNG HUN KHÓI & CỒN Y TẾ NHẠT</span>
+            </div>
+            <div class="state-toggle" role="tablist" aria-label="Chuyển trạng thái nhân vật">
+              <button class="state-btn active" type="button" data-state="amnesia">Sau Tai Nạn: Khờ & Nũng Nịu</button>
+              <button class="state-btn" type="button" data-state="instinct">Bản Năng Mất Bộ Lọc</button>
+              <button class="state-btn" type="button" data-state="past">Bóng Ma 5 Năm Trước</button>
+            </div>
+          </div>
+          <div class="spotlight-body">
+            <div id="spotlightDesc"></div>
+            <div class="trigger-box">
+              <h4>6 Tác Nhân Kích Hoạt Hồi Phục Ký Ức</h4>
+              <ul class="trigger-list" id="triggerList"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="npcFilters" role="tablist" aria-label="Lọc nhân vật phụ"></div>
+        <div class="npc-grid" id="npcContainer"></div>
+      </div>
+    </section>
+
+    <section id="commands">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Bảng Lệnh Tiện Ích</div>
+          <h2>Điều Khiển Nhịp Truyện Bằng Một Dòng Nhắn</h2>
+          <p class="lead">Tất cả thông báo và bảng tra cứu đều hiển thị gọn sạch bằng chữ thuần, không làm rối màn hình trò chuyện. Bấm để sao chép nhanh bất kỳ lệnh nào.</p>
+        </div>
+        <div class="cmd-grid" id="cmdContainer"></div>
+      </div>
+    </section>
+
+    <section id="profile-builder">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Trình Tạo Hồ Sơ XML</div>
+          <h2>Thiết Lập Nhân Vật Nữ Của Bạn (FemPOV)</h2>
+          <p class="lead">Điền thông tin để tạo tự động khối XML <code>&lt;user_profile&gt;</code> chuẩn. Ô độ tuổi hoàn toàn tùy chọn và không bị ép cố định.</p>
+        </div>
+
+        <div class="builder-grid">
+          <div class="form-panel">
+            <div class="field-row">
+              <div class="field">
+                <label for="fName">Tên nhân vật</label>
+                <input id="fName" type="text" placeholder="vd: Lâm Vãn Thanh" value="Lâm Vãn Thanh" />
+              </div>
+              <div class="field">
+                <label for="fAge">Độ tuổi (Tùy chọn)</label>
+                <input id="fAge" type="number" min="1" max="99" placeholder="Bỏ trống nếu không muốn cố định" />
+                <small>Để trống để giữ tự do. Nhập dưới 18 sẽ tự động khóa chế độ SFW.</small>
+                <div class="age-alert" id="ageAlert">Bạn đang nhập tuổi dưới 18 — câu chuyện sẽ tự động tắt hoàn toàn nội dung thân mật 18+ để đảm bảo an toàn.</div>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="fCompany">Tập đoàn riêng của bạn (Chức vụ: CEO)</label>
+                <input id="fCompany" type="text" placeholder="vd: Tập đoàn Khải Thần (启辰集团)" value="Tập đoàn Khải Thần (启辰集团)" />
+                <small>Bạn đang là CEO tập đoàn riêng và kiêm luôn chức Quyền CEO Tập đoàn Kỷ Thị của chồng.</small>
+              </div>
+              <div class="field">
+                <label for="fPronouns">Cách xưng hô với Kỷ Trầm Chu</label>
+                <input id="fPronouns" type="text" placeholder="vd: tôi - anh / em - anh" value="tôi - anh" />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="fScent">Mùi hương đặc trưng</label>
+                <input id="fScent" type="text" placeholder="vd: trà trắng lạnh và mưa đêm" value="trà trắng lạnh và gỗ đàn hương nhạt" />
+              </div>
+              <div class="field">
+                <label for="fKeepsake">Vật kỷ niệm từ 5 năm trước (Tô Cảnh Dư)</label>
+                <input id="fKeepsake" type="text" value="Chiếc đồng hồ đeo tay vỡ mặt kính cất trong ngăn kéo khóa riêng" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="fLook">Ngoại hình nổi bật</label>
+              <input id="fLook" type="text" value="Tóc đen dài buộc thấp gọn gàng, ánh mắt điềm tĩnh sắc sảo, mặc áo trench coat màu be tối giản" />
+            </div>
+
+            <div class="field">
+              <label for="fPersonality">Tính cách trong 3 năm hôn nhân lạnh nhạt</label>
+              <textarea id="fPersonality">Bình tĩnh, sắc bén, biết giấu kín cảm xúc sau lớp vỏ Kỷ Phu Nhân hoàn hảo; chưa từng mềm lòng trước Kỷ Trầm Chu suốt 3 năm chung sống.</textarea>
+            </div>
+
+            <div class="field">
+              <label for="fStance">Tâm thế ban đầu khi anh ta mất trí nhớ</label>
+              <select id="fStance">
+                <option value="Lạnh lùng lợi dụng cơ hội nắm quyền Tập đoàn để trả thù tới cùng">Lạnh lùng lợi dụng để trả thù</option>
+                <option value="Giả vờ dịu dàng dỗ dành để thao túng và khiến anh ta lệ thuộc tuyệt đối">Ngọt ngào thao túng</option>
+                <option value="Bất ngờ chấn động, vừa cảnh giác vừa dao động trước vẻ khờ khạo dính người">Chấn động & giằng xé</option>
+                <option value="Muốn nhân cơ hội điều tra lại toàn bộ sự thật đêm bão 5 năm trước">Điều tra & đối chất quá khứ</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="fSecret">Bí mật riêng (chỉ bạn biết, không ai tự đoán được)</label>
+              <textarea id="fSecret">Đã bí mật thu gom 14% cổ phần Tập đoàn Kỷ Thị thông qua một quỹ đầu tư vỏ bọc ở Hồng Kông, chỉ chờ thời điểm chín muồi để hạ bệ Kỷ Trầm Chu.</textarea>
+            </div>
+
+            <div class="field" style="margin-bottom:0;">
+              <label for="fOpening">Chọn cảnh mở màn tại Phòng VIP Tầng 18 (tùy chọn kèm theo)</label>
+              <select id="fOpening">
+                <option value="0">Kịch bản 1 — Lạnh lùng bước vào như 3 năm qua</option>
+                <option value="1">Kịch bản 2 — Cầm bản Ủy quyền Tập đoàn đặt thẳng trước giường bệnh</option>
+                <option value="2">Kịch bản 3 — Mỉm cười dịu dàng thử phản ứng của anh ta</option>
+                <option value="none">Không kèm cảnh mở màn (chỉ gửi XML + Bắt đầu)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="preview-panel">
+            <div class="dossier-top" style="margin-bottom:12px;">
+              <span>XEM TRƯỚC KHỐI XML HỒ SƠ</span>
+              <span>FEMPOV</span>
+            </div>
+            <pre class="xml-box" id="xmlOutput"></pre>
+            <div class="preview-actions">
+              <button class="btn btn-primary" type="button" id="copyXmlStart">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Sao chép XML + Bắt đầu
+              </button>
+              <button class="btn btn-secondary" type="button" id="copyXmlOnly">Chỉ sao chép XML</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="transfer">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Chuyển Sinh Phòng Trò Chuyện</div>
+          <h2>Sang Phòng Mới Không Mất Ký Ức & Cổ Phần</h2>
+          <p class="lead">Khi cuộc chơi đã dài, dùng lần lượt Phần 1 ở cuối phòng cũ và Phần 2 ở phòng mới để giữ nguyên 100% chỉ số hồi phục ký ức, quyền lực Kỷ Thị và khung hình đang dừng.</p>
+        </div>
+        <div class="transfer-box">
+          <div class="tab-row" role="tablist">
+            <button class="tab-btn active" type="button" data-transfer="part1">Phần 1 — Xuất Hồ Sơ 9 Mục (Phòng Cũ)</button>
+            <button class="tab-btn" type="button" data-transfer="part2">Phần 2 — Nạp Hồ Sơ & Nối Tiếp (Phòng Mới)</button>
+          </div>
+          <pre class="xml-box" id="transferOutput"></pre>
+          <button class="btn btn-primary" type="button" id="copyTransferBtn">Sao chép nội dung phần đang chọn</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Hôn Ước Vong Trần (忘尘婚约)</strong> · Cẩm nang dành riêng cho người chơi · Thiết kế Dark Editorial gói gọn trong một file duy nhất.
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const DATA = {
+      timeline: [
+        {
+          step: "5 NĂM TRƯỚC",
+          title: "Đêm Bão Cảng Đông Hải",
+          desc: "Kỷ Trầm Chu lạnh máu cắt hạn mức bảo lãnh và phong tỏa nguồn cứu trợ, gián tiếp đẩy Tô Cảnh Dư — người bạn từng yêu — vào bi kịch tử vong giữa đêm bão."
+        },
+        {
+          step: "5 → 3 NĂM TRƯỚC",
+          title: "Hai Năm Kẻ Thù",
+          desc: "Bạn và Kỷ Trầm Chu đối đầu gay gắt trên thương trường Thượng Hải. Bạn âm thầm xây vây cánh và nắm thóp mảng cổ phần chiến lược Kỷ Thị buộc phải có."
+        },
+        {
+          step: "3 NĂM TRƯỚC → NAY",
+          title: "Hôn Ước Lạnh Như Băng",
+          desc: "Ký Hôn Ước Hợp Đồng 3 năm để bạn bước thẳng vào lõi quyền lực nhà họ Kỷ. Ba năm tại Tư Nam Công Quán ngủ hai cánh nhà riêng biệt, chạm mặt sắc như dao."
+        },
+        {
+          step: "HIỆN TẠI · MỞ MÀN",
+          title: "Tai Nạn & CEO Song Song 2 Đế Chế",
+          desc: "Tỉnh dậy tại Phòng VIP Tầng 18 Bệnh viện Hoa Sơn, anh ta quên sạch 5 năm, hóa khờ nũng nịu bám vợ, không tin lời thư ký — còn bạn (vốn là CEO tập đoàn riêng) kiêm luôn chức Quyền CEO Tập đoàn Kỷ Thị của chồng."
+        }
+      ],
+      arcs: [
+        {
+          title: "Nhánh 1 — Trả Thù Tới Cùng",
+          desc: "Giữ thái độ băng lạnh, dùng quyền điều hành tạm thời từng bước rút ruột và thâu tóm Kỷ Thị. Anh ta càng tủi thân bám víu thì ngày mảnh ký ức 5 năm vỡ tung càng khốc liệt."
+        },
+        {
+          title: "Nhánh 2 — Ngọt Mật Chết Người",
+          desc: "Cố tình chiều chuộng, dỗ dành để anh ta lún sâu lệ thuộc 100% vào bạn và tin tưởng tuyệt đối — biến sự ngọt ngào ấy thành lưỡi dao chí mạng khi sự thật lộ ra."
+        },
+        {
+          title: "Nhánh 3 — Lệch Quỹ Đạo",
+          desc: "Dao động trước sự chân thành ngây ngô và bản năng dính người của anh ta, nhưng liên tục bị bóng ma Tô Cảnh Dư cùng ánh mắt của Tô Niệm An kéo giật lại."
+        },
+        {
+          title: "Nhánh 4 — Phá Cục & Chuộc Tội",
+          desc: "Đối mặt trực diện nợ máu 5 năm trước, cùng lật đổ âm mưu cướp ghế của Kỷ Minh Kiệt trong Hội đồng Quản trị và viết lại điều khoản bản hôn ước."
+        }
+      ],
+      spotlight: {
+        amnesia: `
+          <p style="margin-top:0;color:var(--text);"><strong>Lớp vỏ khờ khạo, ngây ngô & bám vợ:</strong> Mất sạch 5 năm ký ức đầy máu lạnh, Kỷ Trầm Chu kiên quyết không tin lời Chu Tư Viễn rằng hai người là vợ chồng hợp đồng lạnh nhạt.</p>
+          <p style="color:var(--text-muted);">Anh ta sợ bị bỏ một mình trong phòng bệnh, hay níu vạt áo khoác, nắm chặt ngón tay bạn, dụi trán vào hõm vai đòi dỗ. Nếu bị bạn quát hoặc đẩy ra, anh ta không nổi giận kiểu tổng tài mà lập tức im bặt, vành mắt đỏ hoe tủi thân nhưng vẫn lì lợm không chịu buông tay.</p>
+        `,
+        instinct: `
+          <p style="margin-top:0;color:var(--text);"><strong>Mất bộ lọc kiềm chế — Dâm, thẳng thắn & mạnh bạo:</strong> Trước tai nạn anh ta là kẻ cấm dục kiềm chế đến cực đoan. Khi lớp lý trí ấy sụp đổ, dục vọng và sự tham lam da thịt bộc lộ trần trụi không chút che giấu.</p>
+          <p style="color:var(--text-muted);">Ngoài mặt có thể dùng gương mặt ngây thơ vô tội để đòi ôm hôn thẳng thắn, nhưng hễ bạn đáp lại nửa nhịp, thân hình 1m88 và lực tay siết chặt của anh ta lập tức áp sát, hôn sâu và chiếm hữu đầy tham lam — giọng vẫn khàn ướt gọi <em>“vợ ơi”</em> nhưng sức nặng cơ thể lại khó lòng thoát ra.</p>
+        `,
+        past: `
+          <p style="margin-top:0;color:var(--text);"><strong>Bản ngã cũ lóe sáng khi chạm tác nhân:</strong> Ẩn sâu sau đôi mắt ẩm ướt ngây ngô vẫn là vị Chủ tịch lạnh máu từng ký lệnh phong tỏa vốn 5 năm trước.</p>
+          <p style="color:var(--text-muted);">Mỗi khi chạm trúng tác nhân ký ức (vết sẹo mu bàn tay phải, tên Tô Cảnh Dư, bản Hôn Ước cũ...), một cơn đau nhói xuyên thái dương sẽ khiến nụ cười ngơ ngác tắt phụt trong 2–3 giây — để lộ ánh mắt sắc lạnh như lưỡi dao trước khi anh ta lại ôm đầu ngơ ngác hỏi vừa nãy mình đã nói gì.</p>
+        `
+      },
+      triggers: [
+        "Vết sẹo mờ trên mu bàn tay phải (từ mảnh kính vỡ sau tang lễ 5 năm trước).",
+        "Nghe trực tiếp tên Tô Cảnh Dư hoặc Dự án Cảng Đông Hải.",
+        "Nhìn thấy bản gốc Hôn Ước 3 Năm hoặc hai phòng ngủ tách biệt tại Tư Nam Công Quán.",
+        "Chạm mặt ánh mắt căm hận của Tô Niệm An hoặc lời móc mỉa của Kỷ Minh Kiệt / Cố Vãn Sơ.",
+        "Hồ sơ phong tỏa vốn 5 năm trước trong két sắt tầng 50 Tháp Kỷ Thị.",
+        "Thái độ quá tàn nhẫn hoặc lời nhắc thẳng món nợ máu từ chính bạn."
+      ],
+      npcs: [
+        { name: "Chu Tư Viễn (32)", group: "corporate", role: "Thư ký trưởng của Kỷ Trầm Chu", desc: "Theo Kỷ Trầm Chu 7 năm, trung thành tuyệt đối. Người nói thật chuyện hôn nhân lạnh nhạt ở phòng bệnh; buộc phải báo cáo công việc cho bạn nhưng luôn âm thầm canh chừng.", note: "Không biết kế hoạch trả thù sâu kín của bạn." },
+        { name: "Bác sĩ Lâm Hạc Niên (41)", group: "hospital", role: "Trưởng khoa Thần kinh · BV Hoa Sơn", desc: "Bác sĩ điều trị trực tiếp, nắm bệnh án gốc và lịch chụp chiếu não. Hiểu rõ cơ chế hồi phục trí nhớ 5 năm của Kỷ Trầm Chu.", note: "Đang bị người của Kỷ Minh Kiệt ngầm dò hỏi bệnh án." },
+        { name: "Kỷ Minh Kiệt (39)", group: "corporate", role: "Anh họ · Phó Chủ tịch Thường trực", desc: "Cười hòa nhã nhưng dao giấu sau lưng. Đang móc nối cổ đông cũ đòi triệu tập Hội đồng Quản trị bất thường để cướp ghế điều hành.", note: "Mối đe dọa trực tiếp nhất tại Tháp Kỷ Thị." },
+        { name: "Cố Vãn Sơ (28)", group: "corporate", role: "Thiên kim Ngân hàng Đầu tư Cố Thị", desc: "Nắm 12% cổ phần liên kết. Từng muốn liên hôn với Kỷ Trầm Chu, coi cuộc hôn nhân của bạn là hợp đồng tạm và tìm cách tiếp cận anh ta lúc đang mất trí nhớ.", note: "Thường bị chính vẻ bám vợ của Kỷ Trầm Chu phũ thẳng." },
+        { name: "Tô Niệm An (24)", group: "past", role: "Em gái của Tô Cảnh Dư", desc: "Giữ chiếc đồng hồ vỡ kim và hồ sơ Cảng Đông Hải của anh trai. Luôn nhắc bạn nhớ món nợ máu 5 năm trước mỗi khi bạn mềm lòng.", note: "Ngòi nổ cảm xúc & đạo đức lớn nhất." },
+        { name: "Luật sư Tạ Trường Phong (45)", group: "corporate", role: "Cố vấn pháp lý độc lập Kỷ Thị", desc: "Người soạn Hôn Ước 3 năm và Khoản 9.4 Ủy quyền Khẩn cấp. Trung lập tuyệt đối, chỉ hành động theo giấy trắng mực đen.", note: "Nắm giữ các điều khoản ẩn về chuyển nhượng cổ phần." },
+        { name: "Dì Trần — Trần Tú Mai (54)", group: "home", role: "Quản gia trưởng Tư Nam Công Quán", desc: "Chứng kiến 3 năm lạnh như băng; nay thấy cậu chủ bám vợ làm nũng lại mừng thầm, thường vô tình tạo tình huống gần gũi tréo ngoe.", note: "Không biết gì về mối thù 5 năm trước." }
+      ],
+      commands: [
+        { code: "/nsfw đậm", desc: "Mặc định — thân mật trực diện, không cắt cảnh (có thể đổi: /nsfw vừa, /nsfw nhẹ, /nsfw tắt)." },
+        { code: "/mood hài-ngược", desc: "Đổi không khí cảnh: hài-ngược (mặc định) · nũng-nịu · căng-thẳng · trả-thù · thương-trường · vỡ-ký-ức." },
+        { code: "/phone", desc: "Xem tin nhắn WeChat (Chu Tư Viễn, Tô Niệm An...), cuộc gọi nhỡ & thông báo Tập đoàn." },
+        { code: "/kyuc", desc: "Kiểm tra % hồi phục trí nhớ 5 năm của Kỷ Trầm Chu, tác nhân đã chạm & mảnh ký ức gần nhất." },
+        { code: "/tapdoan", desc: "Xem cán cân quyền lực tại Tập đoàn Kỷ Thị, động thái Kỷ Minh Kiệt & hướng Arc hiện tại." },
+        { code: "/length 2", desc: "Chỉnh độ dài mỗi lượt: /length 1 (gọn sắc) · /length 2 (vừa vặn) · /length 3 (dài chi tiết)." },
+        { code: "/pov Trầm Chu", desc: "Khóa góc nhìn nội tâm vào Kỷ Trầm Chu, hoặc /pov User để ẩn nội tâm nhân vật." },
+        { code: "/tua", desc: "Tua nhanh thời gian/địa điểm (vd: /tua sáng hôm sau tại phòng họp tầng 50 Tháp Kỷ Thị)." },
+        { code: "/noi", desc: "Viết nối tiếp nguyên văn đúng vị trí bị ngắt nếu lượt trước bị cắt giữa chừng." },
+        { code: "/recap", desc: "Xem tóm tắt ngắn gọn tình hình hiện tại, % ký ức và các đầu mối đang mở." }
+      ],
+      openings: [
+        "Tôi đẩy cửa Phòng VIP Tầng 18 bước vào đúng lúc Chu Tư Viễn vừa gập tập tài liệu lại. Không cởi áo khoác, tôi đặt túi xách lên chiếc ghế sofa cạnh cửa, dừng cách giường bệnh hai bước chân và nhìn thẳng vào miếng băng gạc trắng bên thái dương Kỷ Trầm Chu với ánh mắt phẳng lặng như ba năm qua vẫn thế.",
+        "Cửa phòng bệnh khẽ bật mở. Trên tay tôi không phải giỏ hoa thăm bệnh mà là tập hồ sơ chuyển giao quyền điều hành Tập đoàn Kỷ Thị theo Khoản 9.4 vừa được Luật sư Tạ đóng dấu. Tôi bước qua Chu Tư Viễn, đứng ngay bên mép giường bệnh và đặt tập hồ sơ xuống chiếc bàn đẩy trước mặt Kỷ Trầm Chu.",
+        "Nghe tiếng Chu Tư Viễn đang cố giải thích chuyện hôn nhân lạnh nhạt sau cánh cửa hé mở, tôi khẽ gõ hai nhịp rồi bước vào, trên môi mang theo một nụ cười dịu dàng mà suốt ba năm qua Kỷ Trầm Chu chưa từng được thấy. Tôi đi thẳng tới cạnh giường bệnh, hỏi khẽ bằng giọng êm ru: \"Đầu anh còn đau nhiều không?\""
+      ],
+      transfer: {
+        part1: `(OOC: LỆNH CHUYỂN SINH — TỔNG KẾT TOÀN BỘ HỒ SƠ ĐỂ CHUYỂN PHÒNG TRÒ CHUYỆN MỚI)
+
+Hãy DỪNG CÂU CHUYỆN NGAY TẠI ĐÂY.
+- KHÔNG đẩy cốt truyện thêm, KHÔNG viết tiếp cảnh hay lời thoại mới.
+- Chỉ dùng văn bản thuần, đề mục và gạch đầu dòng rõ ràng (0% HTML/XML) để tôi dễ đọc, rà soát và chỉnh sửa trước khi mang sang phòng mới.
+- TUYỆT ĐỐI KHÔNG tóm tắt qua loa, KHÔNG làm mất độ tương phản Hài Ngược của Kỷ Trầm Chu, KHÔNG tự ý gán hay đoán con số tuổi của tôi nếu tôi chưa từng khai báo, và KHÔNG bịa thêm chi tiết chưa từng xảy ra. Nếu có chi tiết nào không còn nhớ chắc chắn, ghi thẳng là [Chưa rõ - cần người chơi bổ sung].
+
+Hãy viết bản HỒ SƠ CHUYỂN SINH đầy đủ, sắc nét theo đúng 9 MỤC dưới đây:
+
+====================================================================
+I. MỐC THỜI GIAN & KHÔNG GIAN HIỆN TẠI
+====================================================================
+- Thứ, Ngày/Tháng/Năm & Giờ cụ thể tại Thượng Hải:
+- Thời tiết, ánh sáng, mùi hương và bầu không khí hiện tại:
+- Địa điểm chính xác (Phòng VIP Tầng 18 BV Quốc tế Hoa Sơn / Tháp Kỷ Thị / Biệt thự Tư Nam Công Quán / Phòng Trà Tĩnh Tâm / địa điểm khác):
+- Vị trí hiện tại của từng nhân vật liên quan (Tôi, Kỷ Trầm Chu và các nhân vật phụ đang có mặt hoặc ở gần):
+
+====================================================================
+II. HỒ SƠ NHÂN VẬT CỦA TÔI (CEO SONG SONG 2 TẬP ĐOÀN) & TRẠNG THÁI
+====================================================================
+- Tên, Giới tính (Nữ - FemPOV), Độ tuổi (chỉ ghi nếu tôi từng tự khai báo; nếu để trống thì ghi [Để mở - trưởng thành]):
+- Tập đoàn riêng đang làm CEO (mặc định Tập đoàn Khải Thần hoặc tên tôi đã đặt) & trạng thái kiêm nhiệm Quyền CEO Tập đoàn Kỷ Thị (theo Khoản 9.4):
+- Cách xưng hô đang dùng với Kỷ Trầm Chu, ngoại hình, mùi hương và nét tính cách đã thể hiện:
+- Trang phục hiện tại, vật tùy thân (bao gồm vật kỷ niệm 5 năm trước liên quan Tô Cảnh Dư) & tình trạng cơ thể (chỉnh tề, xộc xệch, dấu vết vật lý/mùi tuyết tùng còn vương nếu có):
+- Bí mật riêng & kế hoạch trả thù ngầm của tôi (ghi rõ phần nào ĐÃ LỘ cho ai, phần nào TUYỆT ĐỐI CHƯA LỘ):
+
+====================================================================
+III. TRẠNG THÁI KỶ TRẦM CHU (29) & CHỈ SỐ HỒI PHỤC KÝ ỨC 5 NĂM
+====================================================================
+- Chỉ số hồi phục ký ức hiện tại: [XX]% | Giai đoạn: [Mù Sương 0–24% / Chớp Sáng 25–49% / Giằng Xé 50–79% / Toàn Bộ Sự Thật 80–100%]:
+- Các tác nhân kích hoạt IC đã chạm phải (vết sẹo 3cm mu bàn tay phải, tên Tô Cảnh Dư, Dự án Cảng Đông Hải, bản Hôn Ước 3 năm, phòng ngủ tách biệt Đông–Tây, hồ sơ két sắt tầng 50, thái độ của tôi...):
+- Các mảnh ký ức cụ thể đã từng lóe sáng (nếu có) và phản ứng ngay sau cơn đau đầu:
+- Tình trạng sức khỏe, trang phục, nhẫn bạch kim trên ngón áp út trái & mức độ tin lời Chu Tư Viễn (Phủ nhận hoàn toàn / Bắt đầu ngờ ngợ / Đã xác nhận):
+- Mức độ bám dính, nũng nịu & bản năng mất bộ lọc hiện tại (cách anh ta nhìn nhận và cư xử với tôi):
+- Ghi nhớ Canon A cố định (nếu đã nhớ lại): Đêm bão 5 năm trước lúc ký lệnh anh ta KHÔNG biết Tô Cảnh Dư là người yêu của tôi, chỉ biết rõ từ cuộc xô xát sau tang lễ (vết sẹo mu bàn tay phải) và vẫn lạnh nhạt suốt 5 năm sau đó.
+
+====================================================================
+IV. CỤC DIỆN TẬP ĐOÀN KỶ THỊ, TẬP ĐOÀN RIÊNG & HƯỚNG ARC
+====================================================================
+- Tình trạng quyền điều hành tạm thời của tôi tại Tập đoàn Kỷ Thị (Ổn định / Đang bị chất vấn / Áp đảo):
+- Các quyết định thương trường, hợp đồng, lệnh điều chuyển nhân sự/cổ phần lớn tôi đã ký tại cả Tập đoàn riêng lẫn Kỷ Thị:
+- Tình trạng âm mưu triệu tập Hội đồng Quản trị bất thường của phe Kỷ Minh Kiệt (24% cổ phần) & thái độ 12% cổ phần liên kết của Cố Vãn Sơ:
+- Hồ sơ điều tra dang dở trong két sắt tầng 50 của Kỷ Trầm Chu trước tai nạn (đã bị tôi mở/xem/xử lý chưa):
+- Hướng Arc hiện tại đang nghiêng về nhánh nào (Trả Thù Tới Cùng / Ngọt Mật Chết Người / Lệch Quỹ Đạo / Phá Cục & Chuộc Tội) và lý do:
+
+====================================================================
+V. BẢN ĐỒ QUAN HỆ & TRẠNG THÁI 7 NHÂN VẬT PHỤ
+====================================================================
+Ghi rõ trạng thái gần nhất, thái độ với tôi và động thái đang làm của từng người (chưa gặp thì ghi [Chưa chạm mặt]):
+1. Chu Tư Viễn (Thư ký trưởng · 32 tuổi):
+2. Bác sĩ Lâm Hạc Niên (Trưởng khoa Thần kinh BV Hoa Sơn · 41 tuổi):
+3. Kỷ Minh Kiệt (Anh họ · Phó Chủ tịch Thường trực · 39 tuổi):
+4. Cố Vãn Sơ (Thiên kim Ngân hàng Đầu tư Cố Thị · 28 tuổi):
+5. Tô Niệm An (Em gái Tô Cảnh Dư · 24 tuổi):
+6. Luật sư Tạ Trường Phong (Cố vấn pháp lý độc lập · 45 tuổi):
+7. Dì Trần — Trần Tú Mai (Quản gia trưởng Tư Nam Công Quán · 54 tuổi):
+- Nhân vật phụ mới phát sinh đáng chú ý (nếu có):
+
+====================================================================
+VI. BIÊN NIÊN SỬ SỰ KIỆN, NHỊP HÀI NGƯỢC & NÚT THẮT ĐÃ QUA
+====================================================================
+Liệt kê ngắn gọn theo trình tự từng ngày/chặng:
+- Các sự kiện trọng tâm tại phòng bệnh, Tháp Kỷ Thị, Tư Nam Công Quán và Bến Thượng Hải.
+- Những khoảnh khắc hài ngược đáng nhớ (màn cãi bướng với Chu Tư Viễn, phũ Cố Vãn Sơ, lời hứa trẻ con, hoặc cú lóe ký ức lạnh buốt).
+- Các lời hẹn, tin nhắn WeChat, chứng cứ, hiểu lầm hoặc nút thắt chưa giải quyết.
+
+====================================================================
+VII. TƯỜNG LỬA NHẬN THỨC (AI BIẾT GÌ — AI CHƯA BIẾT GÌ)
+====================================================================
+1. ĐIỀU TỪNG NHÂN VẬT ĐÃ BIẾT (ghi rõ nguồn IC hợp lệ: trực tiếp thấy/nghe/đọc tài liệu hay được ai kể):
+   - Kỷ Trầm Chu đã biết:
+   - Chu Tư Viễn đã biết:
+   - Kỷ Minh Kiệt & Cố Vãn Sơ đã biết:
+   - Tô Niệm An đã biết:
+   - Bác sĩ Lâm, Luật sư Tạ & Dì Trần đã biết:
+2. ĐIỀU MỌI NHÂN VẬT TUYỆT ĐỐI CHƯA BIẾT (bí mật hồ sơ, cổ phần ngầm, kế hoạch trả thù chưa lộ, suy nghĩ nội tâm của tôi, chuyện xảy ra sau cửa đóng kín khi họ vắng mặt):
+
+====================================================================
+VIII. LỊCH SỬ THÂN MẬT 18+ & DẤU VẾT VẬT LÝ
+====================================================================
+- Hai người đã đi tới giới hạn thân mật nào, ở địa điểm nào (Phòng VIP Tầng 18 / Văn phòng Tầng 50 / Tư Nam Công Quán...):
+- Sắc thái đã diễn ra (Pha 1 khờ nũng nịu × bản năng mạnh bạo hay Pha 2 giằng xé cay đắng), phản ứng dư âm bám dính ngay sau đó:
+- Dấu vết vật lý còn lại trên cơ thể, trang phục bỏ quên hoặc rủi ro bị người khác bắt gặp (nếu có):
+
+====================================================================
+IX. KHUNG HÌNH ĐÓNG BĂNG & CÀI ĐẶT HIỆN TẠI
+====================================================================
+- Không gian chi tiết, ánh sáng, âm thanh và những ai đang trong tầm nghe/nhìn.
+- Vị trí đứng/ngồi, khoảng cách cơ thể, tay ai đang chạm vào đâu và đạo cụ/tài liệu trên tay từng người ngay lúc dừng.
+- Trích chính xác 2–4 câu hành động hoặc lời thoại CUỐI CÙNG vừa diễn ra ngay trước lúc dừng.
+- Chế độ đang bật: /nsfw (đậm/vừa/nhẹ/tắt), /mood (hài-ngược/...), /length (1/2/3), /pov (bật/tắt nội tâm *...*).
+- Mọi lưu ý riêng về văn phong, nhịp độ hoặc gu tương tác tôi từng nhắc cần tiếp tục giữ nguyên.`,
+        part2: `(OOC: NẠP HỒ SƠ CHUYỂN SINH — TIẾP TỤC CÂU CHUYỆN TỪ PHÒNG TRÒ CHUYỆN CŨ)
+
+Dưới đây là toàn bộ HỒ SƠ CHUYỂN SINH 9 mục từ phòng trò chuyện trước. Hãy thực hiện đúng 5 yêu cầu sau:
+1. Ghi nhận toàn bộ thông tin bên dưới là sự thật cố định tuyệt đối — không tự sửa, không tự gán số tuổi cho tôi nếu hồ sơ để mở, giữ đúng Canon A (5 năm trước lúc ký lệnh Kỷ Trầm Chu không biết Tô Cảnh Dư là người yêu tôi, chỉ biết rõ sau tang lễ) và giữ nguyên vai trò CEO song song 2 tập đoàn của tôi.
+2. Giữ chặt Tường lửa nhận thức theo Mục VII: từng nhân vật chỉ biết đúng phần ĐÃ BIẾT, tuyệt đối không tự biết bí mật hồ sơ hay chuyện xảy ra khi họ vắng mặt.
+3. Khôi phục chính xác chỉ số % hồi phục ký ức 5 năm của Kỷ Trầm Chu, hướng Arc, cục diện Tập đoàn Kỷ Thị, dấu vết vật lý, chế độ /nsfw, /mood, /length, /pov và hiển thị đầy đủ trong Hồ Sơ Vong Trần ở cuối lượt.
+4. Giữ nguyên nguyên tắc nhập vai: 0% HTML trong phòng chat, thông báo chỉ dùng khung trích dẫn Markdown thuần >, cấm nhại/thuật lại hành động & lời thoại của tôi, không viết hộ hành động/suy nghĩ của tôi, hạn chế tối đa dấu  — , giữ dòng suy nghĩ nội tâm *...* (nếu /pov đang bật) và không hỏi chọn A/B cuối lượt.
+5. Nối mạch thật gọn trong 2–3 câu ngay tại KHUNG HÌNH ĐÓNG BĂNG (Mục IX), rồi tiếp tục câu chuyện tự nhiên ngay từ đúng khoảnh khắc đó.
+
+--- BẮT ĐẦU HỒ SƠ CHUYỂN SINH ---
+
+[Dán toàn bộ bản Hồ Sơ Chuyển Sinh 9 mục từ phòng trò chuyện cũ vào đây]
+
+--- KẾT THÚC HỒ SƠ CHUYỂN SINH ---`
+      }
+    };
+
+    const $ = (sel) => document.querySelector(sel);
+    const showToast = (msg) => {
+      const t = $("#toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.remove("show"), 2400);
+    };
+    const copyText = async (text, label) => {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(label || "Đã sao chép vào bộ nhớ tạm");
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(label || "Đã sao chép vào bộ nhớ tạm");
+      }
+    };
+
+    // Render Timeline & Arcs
+    $("#timelineContainer").innerHTML = DATA.timeline.map((item) => `
+      <article class="card">
+        <span class="step-tag">${item.step}</span>
+        <h3>${item.title}</h3>
+        <p>${item.desc}</p>
+      </article>
+    `).join("");
+
+    $("#arcContainer").innerHTML = DATA.arcs.map((a) => `
+      <article class="arc-card">
+        <h3>${a.title}</h3>
+        <p>${a.desc}</p>
+      </article>
+    `).join("");
+
+    // Render Spotlight & Triggers
+    const setSpotlight = (key) => {
+      $("#spotlightDesc").innerHTML = DATA.spotlight[key];
+      document.querySelectorAll(".state-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.state === key);
+      });
+    };
+    setSpotlight("amnesia");
+    document.querySelectorAll(".state-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setSpotlight(btn.dataset.state));
+    });
+    $("#triggerList").innerHTML = DATA.triggers.map((t) => `<li>${t}</li>`).join("");
+
+    // Render NPCs with Filters
+    const groups = [
+      { id: "all", label: "Tất cả (7)" },
+      { id: "corporate", label: "Tập đoàn Kỷ Thị" },
+      { id: "hospital", label: "Bệnh viện Hoa Sơn" },
+      { id: "past", label: "Quá khứ 5 năm trước" },
+      { id: "home", label: "Tư Nam Công Quán" }
+    ];
+    let currentGroup = "all";
+    const renderNPCs = () => {
+      $("#npcFilters").innerHTML = groups.map((g) => `
+        <button class="chip ${g.id === currentGroup ? "active" : ""}" type="button" data-group="${g.id}">${g.label}</button>
+      `).join("");
+      const list = currentGroup === "all" ? DATA.npcs : DATA.npcs.filter((n) => n.group === currentGroup);
+      $("#npcContainer").innerHTML = list.map((n) => `
+        <article class="card">
+          <span class="npc-role">${n.role}</span>
+          <h3>${n.name}</h3>
+          <p>${n.desc}</p>
+          <div class="npc-meta">${n.note}</div>
+        </article>
+      `).join("");
+      document.querySelectorAll("#npcFilters .chip").forEach((c) => {
+        c.addEventListener("click", () => {
+          currentGroup = c.dataset.group;
+          renderNPCs();
+        });
+      });
+    };
+    renderNPCs();
+
+    // Render Commands
+    $("#cmdContainer").innerHTML = DATA.commands.map((c, idx) => `
+      <div class="cmd-item">
+        <div>
+          <span class="cmd-code">${c.code}</span>
+          <p class="cmd-desc">${c.desc}</p>
+        </div>
+        <button class="copy-mini" type="button" data-cmd="${idx}">Chép</button>
+      </div>
+    `).join("");
+    document.querySelectorAll(".copy-mini").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const cmd = DATA.commands[Number(btn.dataset.cmd)].code;
+        copyText(cmd, `Đã sao chép lệnh ${cmd}`);
+      });
+    });
+
+    // XML Builder
+    const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const buildXML = () => {
+      const name = $("#fName").value.trim() || "Lâm Vãn Thanh";
+      const ageRaw = $("#fAge").value.trim();
+      const ageNum = ageRaw ? Number(ageRaw) : null;
+      $("#ageAlert").style.display = ageNum !== null && ageNum < 18 ? "block" : "none";
+      const ageAttr = ageRaw ? ` age="${esc(ageRaw)}"` : "";
+      const company = $("#fCompany").value.trim() || "Tập đoàn Khải Thần (启辰集团)";
+      const pronouns = $("#fPronouns").value.trim() || "tôi - anh";
+      const scent = $("#fScent").value.trim() || "trà trắng lạnh";
+      const look = $("#fLook").value.trim() || "Tóc đen dài, ánh mắt điềm tĩnh";
+      const personality = $("#fPersonality").value.trim() || "Điềm tĩnh, sắc bén";
+      const stance = $("#fStance").value;
+      const keepsake = $("#fKeepsake").value.trim() || "Kỷ vật từ 5 năm trước";
+      const secret = $("#fSecret").value.trim() || "Bí mật riêng chưa tiết lộ";
+
+      const xml = `<user_profile>
+  <character name="${esc(name)}" gender="Nữ (FemPOV)"${ageAttr} pronouns="${esc(pronouns)}" />
+  <career own_company="${esc(company)}" role="CEO ${esc(company)} · Kiêm Quyền CEO Tập đoàn Kỷ Thị của chồng (Khoản 9.4)" />
+  <appearance look="${esc(look)}" scent="${esc(scent)}" />
+  <psychology personality="${esc(personality)}" revenge_stance="${esc(stance)}" />
+  <past_bond lost_lover="Tô Cảnh Dư (5 năm trước)" keepsake="${esc(keepsake)}" />
+  <secrets ooc_only="true">${esc(secret)}</secrets>
+</user_profile>`;
+      $("#xmlOutput").textContent = xml;
+      return xml;
+    };
+    ["#fName", "#fAge", "#fCompany", "#fPronouns", "#fScent", "#fLook", "#fPersonality", "#fStance", "#fKeepsake", "#fSecret"].forEach((id) => {
+      $(id).addEventListener("input", buildXML);
+      $(id).addEventListener("change", buildXML);
+    });
+    buildXML();
+
+    $("#copyXmlOnly").addEventListener("click", () => {
+      copyText("```xml\n" + buildXML() + "\n```", "Đã sao chép khối XML hồ sơ");
+    });
+    $("#copyXmlStart").addEventListener("click", () => {
+      const openIdx = $("#fOpening").value;
+      const openingText = openIdx === "none" ? "\n\nBắt đầu" : `\n\nBắt đầu\n\n${DATA.openings[Number(openIdx)]}`;
+      copyText("```xml\n" + buildXML() + "\n```" + openingText, "Đã sao chép XML + Cảnh mở màn");
+    });
+
+    // Transfer Tabs
+    let activeTransfer = "part1";
+    const renderTransfer = () => {
+      $("#transferOutput").textContent = DATA.transfer[activeTransfer];
+      document.querySelectorAll(".tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.transfer === activeTransfer);
+      });
+    };
+    renderTransfer();
+    document.querySelectorAll(".tab-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        activeTransfer = b.dataset.transfer;
+        renderTransfer();
+      });
+    });
+    $("#copyTransferBtn").addEventListener("click", () => {
+      copyText(DATA.transfer[activeTransfer], activeTransfer === "part1" ? "Đã sao chép Chuyển Sinh Phần 1" : "Đã sao chép Chuyển Sinh Phần 2");
+    });
+  </script>
+</body>
+</html>
